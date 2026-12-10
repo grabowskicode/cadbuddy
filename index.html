@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADBuddy | From sketch to sheet metal part in SolidWorks</title>
+  <meta name="description" content="CADBuddy is a Claude skill that turns photos, sketches, PDF drawings and STEP files into SolidWorks macros that build real sheet metal parts, checked against your own machines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader"><div class="spinner"></div></div>
+
+  <!-- ============ NAVBAR (shrinks on scroll) ============ -->
+  <header class="navbar" id="navbar">
+    <a href="#top" class="logo">
+      <img src="favicon.png" alt="" class="logo-icon">
+      <span class="logo-text">CAD<span class="gold">Buddy</span></span>
+    </a>
+    <nav id="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pricing" class="btn btn-outline btn-nav">Get CADBuddy</a>
+    </nav>
+    <button class="menu-toggle" id="mobile-menu" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 data-aos="fade-up">From a sketch to a bendable SolidWorks part in <span class="gold">minutes</span></h1>
+        <p class="subheadline" data-aos="fade-up" data-aos-delay="200">
+          Send Claude a photo, a hand sketch, a PDF drawing or a STEP file. CADBuddy writes a SolidWorks
+          macro that builds a real sheet metal part, with flat pattern, checked against your own machines.
+        </p>
+
+        <!-- VSL video (vsl.mp4 in the same folder). Autoplays muted, click to pause/play. -->
+        <div class="video-frame" id="vsl" data-aos="fade-up" data-aos-delay="300">
+          <video id="vsl-video" src="vsl.mp4" autoplay muted playsinline preload="auto"></video>
+          <button class="video-play" id="vsl-play" aria-label="Play video">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 5v14l11-7z"/></svg>
+          </button>
+          <button class="video-sound" id="vsl-sound" aria-label="Turn sound on">
+            <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m23 9-6 6"/><path d="m17 9 6 6"/></svg>
+            <svg class="icon-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+            <span>Tap for sound</span>
+          </button>
+        </div>
+
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+          <a href="#pricing" class="btn btn-primary">Get CADBuddy for €297</a>
+          <a href="#how" class="btn btn-outline">See how it works</a>
+        </div>
+
+        <ul class="hero-points" data-aos="fade-up" data-aos-delay="500">
+          <li><span class="check">✓</span> Runs inside SolidWorks as a VBA macro</li>
+          <li><span class="check">✓</span> Real Base Flange &amp; Edge Flange features</li>
+          <li><span class="check">✓</span> Set up for your own machine park</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Customer drawings eat your CAD time</h2>
+          <p>Every quote starts with someone remodelling a part from a sketch, a photo or a "dumb" STEP file. That is slow, and your CAD person becomes the bottleneck.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card" data-aos="fade-up" data-aos-delay="0">
+            <div class="card-num">01</div>
+            <h3>Messy input</h3>
+            <p>Hand sketches, phone photos, PDFs and STEP files with no feature tree. Nothing your laser or press brake can use directly.</p>
+          </div>
+          <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-num">02</div>
+            <h3>Slow quotes</h3>
+            <p>Remodelling every part by hand delays the quote. The faster shop usually wins the job.</p>
+          </div>
+          <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-num">03</div>
+            <h3>Parts you can't make</h3>
+            <p>Flanges too short for your dies, sheets too thick for your laser. You find out too late.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Everything your shop needs</h2>
+          <p>CADBuddy combines a field-tested macro workflow with a library of known SolidWorks API pitfalls, so macros work more often on the first run.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card feature" data-aos="fade-up" data-aos-delay="0">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg></div>
+            <h3>Any input, one part</h3>
+            <p>Photo, hand sketch, PDF drawing or STEP file. CADBuddy reads the dimensions, tells you what it understood and asks once if a critical size is missing.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h8l5-12h5"/><path d="M3 18v2h8"/></svg></div>
+            <h3>Real sheet metal</h3>
+            <p>Base Flange, Edge Flange, Tabs and Normal Cut, never fake extrudes. Every bend is a named feature, so the flat pattern and bend order are ready for cutting.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+            <h3>Knows your machines</h3>
+            <p>A short setup interview captures your lasers, press brakes, tooling, materials and thicknesses. CADBuddy warns you before it designs something you can't build.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="0">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+            <h3>Self-checking macros</h3>
+            <p>At the end of every run the macro measures the model: overall size, volume, feature count, holes. You see at once whether it matches the drawing.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></div>
+            <h3>Parametric re-runs</h3>
+            <p>Every dimension sits at the top of the macro. Change a number, run it again and get the next size variant, with no extra AI cost.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Field-tested reliability</h3>
+            <p>Built on a macro workflow tested in a real laser and press brake shop, plus a library of known SolidWorks API pitfalls. Errors name the exact step that failed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Start in 3 steps</h2>
+          <p>No server, no plugin, no coding. If you can run a macro, you can use CADBuddy.</p>
+        </div>
+        <div class="grid grid-3 steps">
+          <div class="step" data-aos="fade-up" data-aos-delay="0">
+            <div class="step-num">1</div>
+            <h3>Set up your shop</h3>
+            <p>Install the skill in Claude and answer the setup interview about your machines, tooling and materials. You get your own personalised CADBuddy.</p>
+          </div>
+          <div class="step" data-aos="fade-up" data-aos-delay="100">
+            <div class="step-num">2</div>
+            <h3>Send the drawing</h3>
+            <p>Drop a photo, sketch, PDF or STEP file into Claude. CADBuddy confirms what it sees and writes the macro.</p>
+          </div>
+          <div class="step" data-aos="fade-up" data-aos-delay="200">
+            <div class="step-num">3</div>
+            <h3>Run the macro</h3>
+            <p>Import the .bas file in SolidWorks and press F5. The part builds itself, checks itself and is ready for the flat pattern.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Simple pricing</h2>
+          <p>One payment. A full year of updates and support included.</p>
+        </div>
+        <div class="price-card" data-aos="fade-up">
+          <div class="price-top">
+            <span class="badge">One-time payment</span>
+            <h3>CADBuddy</h3>
+            <div class="price"><span class="amount">€297</span><span class="per">/ 12 months of updates &amp; support</span></div>
+          </div>
+          <ul class="price-list">
+            <li><span class="check">✓</span> The CADBuddy Claude skill</li>
+            <li><span class="check">✓</span> 10–20 minute setup &amp; usage video</li>
+            <li><span class="check">✓</span> Setup interview that builds your shop-specific version</li>
+            <li><span class="check">✓</span> Example macros (brackets, boxes, enclosures)</li>
+            <li><span class="check">✓</span> 12 months of updates and new tested features</li>
+            <li><span class="check">✓</span> 12 months of email support</li>
+          </ul>
+          <!-- CHECKOUT: replace href="#" with your payment link (Stripe, Lemon Squeezy, etc.) -->
+          <a href="#" class="btn btn-primary btn-block btn-pulse">Get CADBuddy now</a>
+          <p class="price-note">Requires a Claude Pro or Team plan, Windows and desktop SOLIDWORKS.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq" data-aos="fade-up">
+          <details>
+            <summary>Do I need to know how to code?</summary>
+            <p>No. Claude writes the macro. You import one file into SolidWorks and press F5. The setup video shows every click.</p>
+          </details>
+          <details>
+            <summary>What do I need to use CADBuddy?</summary>
+            <p>A Claude Pro or Team subscription, a Windows PC and a desktop version of SOLIDWORKS that can run VBA macros. The browser-based SOLIDWORKS xDesign is not supported.</p>
+          </details>
+          <details>
+            <summary>Does the AI take control of my computer?</summary>
+            <p>No. CADBuddy only writes the macro file. You decide when to run it inside SolidWorks, so nothing happens on your machine without you.</p>
+          </details>
+          <details>
+            <summary>Can it work from a photo without dimensions?</summary>
+            <p>A photo alone only shows proportions. Add at least one known dimension, or a ruler in the photo, and CADBuddy can scale the part. Fully dimensioned drawings give the best results.</p>
+          </details>
+          <details>
+            <summary>What kind of parts does it handle best?</summary>
+            <p>Sheet metal and prismatic parts: brackets, boxes, enclosures, plates, holes, slots, bends and patterns. Free-form organic shapes are possible but need more iterations.</p>
+          </details>
+          <details>
+            <summary>What if a macro stops with an error?</summary>
+            <p>Every step in the macro has a name, so the error tells you exactly where it stopped. Send the message back to Claude and you get a fixed macro for that step.</p>
+          </details>
+          <details>
+            <summary>What does support include?</summary>
+            <p>Twelve months of email support on installing and using CADBuddy, plus every update released in that period.</p>
+          </details>
+          <details>
+            <summary>Can you set it up for us live?</summary>
+            <p>Yes. Contact us and we can do the setup with your team on a call and test it on a few of your own parts.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo">
+          <img src="favicon.png" alt="" class="logo-icon">
+          <span class="logo-text">CAD<span class="gold">Buddy</span></span>
+        </a>
+        <p class="footer-tag">AI macros for SolidWorks sheet metal work.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; support</h4>
+        <ul>
+          <!-- Replace with your real support address -->
+          <li><a href="mailto:hello@cadbuddy.com">hello@cadbuddy.com</a></li>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 CADBuddy. All rights reserved.</p>
+      <p class="disclaimer">SOLIDWORKS is a registered trademark of Dassault Systèmes. Claude is a trademark of Anthropic. CADBuddy is an independent product and is not affiliated with or endorsed by either company.</p>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.10/SmoothScroll.min.js"></script>
+  <script>
+    // Always open the page at the top
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+
+    // Hide the loading screen once the page is ready
+    window.addEventListener("load", () => {
+      document.getElementById("preloader").classList.add("loaded");
+      window.scrollTo(0, 0);
+    });
+
+    // Navbar: shrink on scroll + mobile menu
+    document.addEventListener("DOMContentLoaded", () => {
+      const navbar = document.getElementById("navbar");
+      const menuBtn = document.getElementById("mobile-menu");
+      const onScroll = () => navbar.classList.toggle("scrolled", window.scrollY > 50);
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      menuBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        navbar.classList.toggle("active");
+      });
+      document.querySelectorAll("#nav-links a").forEach((link) =>
+        link.addEventListener("click", () => navbar.classList.remove("active"))
+      );
+    });
+
+    // VSL video: click to pause / play, play button visible only while paused
+    (() => {
+      const frame = document.getElementById("vsl");
+      const video = document.getElementById("vsl-video");
+      const soundBtn = document.getElementById("vsl-sound");
+      const sync = () => frame.classList.toggle("paused", video.paused);
+      const toggle = () => (video.paused ? video.play() : video.pause());
+
+      video.addEventListener("click", toggle);
+      document.getElementById("vsl-play").addEventListener("click", toggle);
+      ["play", "pause", "ended"].forEach((ev) => video.addEventListener(ev, sync));
+
+      soundBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        video.muted = !video.muted;
+        if (!video.muted && video.paused) video.play();
+        frame.classList.toggle("sound-on", !video.muted);
+      });
+
+      // If the browser blocks autoplay, show the play button
+      const p = video.play();
+      if (p && p.catch) p.catch(sync);
+      sync();
+    })();
+
+    // Block copying text from the page
+    ["copy", "cut"].forEach((ev) => document.addEventListener(ev, (e) => e.preventDefault()));
+
+    // Fade-up animations on scroll
+    if (window.AOS) AOS.init({ duration: 600, once: true, offset: 100, easing: "ease-in-out" });
+
+    // Smooth mouse-wheel scrolling
+    if (window.SmoothScroll) SmoothScroll({
+      animationTime: 400, stepSize: 75, pulseAlgorithm: true, pulseScale: 4,
+      accelerationDelta: 20, accelerationMax: 1, keyboardSupport: true, arrowScroll: 50, fixedBackground: false
+    });
+  </script>
+</body>
+</html>
