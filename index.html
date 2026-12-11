@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CADBuddy | From sketch to sheet metal part in SolidWorks</title>
-  <meta name="description" content="CADBuddy is a Claude skill that turns photos, sketches, PDF drawings and STEP files into SolidWorks macros that build real sheet metal parts, checked against your own machines.">
+  <title>CADBuddy | Customer drawings to SolidWorks parts in minutes</title>
+  <meta name="description" content="CADBuddy is a Claude skill for SolidWorks: send a photo, sketch, PDF drawing or STEP file and get a macro that builds a real, editable sheet metal or fabricated part, checked against your own machines.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,7 +24,8 @@
       <span class="logo-text">CAD<span class="gold">Buddy</span></span>
     </a>
     <nav id="nav-links">
-      <a href="#features">Features</a>
+      <a href="#what">What it does</a>
+      <a href="#use-cases">Use cases</a>
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -40,10 +41,11 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="container hero-inner">
-        <h1 data-aos="fade-up">From a sketch to a bendable SolidWorks part in <span class="gold">minutes</span></h1>
+        <h1 data-aos="fade-up">Turn any customer drawing into a SolidWorks part in <span class="gold">minutes</span></h1>
         <p class="subheadline" data-aos="fade-up" data-aos-delay="200">
-          Send Claude a photo, a hand sketch, a PDF drawing or a STEP file. CADBuddy writes a SolidWorks
-          macro that builds a real sheet metal part, with flat pattern, checked against your own machines.
+          CADBuddy is a Claude integration for SolidWorks. Give Claude a photo, a hand sketch, a PDF drawing or a STEP file,
+          and it writes a macro that builds the part for you: real sheet metal features, flat pattern ready,
+          every dimension editable, checked against your own machines.
         </p>
 
         <!-- VSL video (vsl.mp4 in the same folder). Autoplays muted, click to pause/play. -->
@@ -60,15 +62,50 @@
         </div>
 
         <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
-          <a href="#pricing" class="btn btn-primary">Get CADBuddy for €297</a>
+          <a href="#pricing" class="btn btn-primary">Get CADBuddy for €97</a>
           <a href="#how" class="btn btn-outline">See how it works</a>
         </div>
 
         <ul class="hero-points" data-aos="fade-up" data-aos-delay="500">
-          <li><span class="check">✓</span> Runs inside SolidWorks as a VBA macro</li>
-          <li><span class="check">✓</span> Real Base Flange &amp; Edge Flange features</li>
-          <li><span class="check">✓</span> Set up for your own machine park</li>
+          <li><span class="check">✓</span> Photo, sketch, PDF or STEP in</li>
+          <li><span class="check">✓</span> Native SolidWorks part out</li>
+          <li><span class="check">✓</span> No coding, no plugin, no server</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHAT IT IS ============ -->
+    <section class="section" id="what">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>What CADBuddy actually does</h2>
+          <p>It turns Claude into a SolidWorks modelling assistant. You describe or show the part, Claude writes a VBA macro, and SolidWorks builds the part feature by feature, exactly as an engineer would model it by hand.</p>
+        </div>
+        <div class="flow" data-aos="fade-up">
+          <div class="flow-step">
+            <div class="flow-label">You send</div>
+            <h3>Drawing or file</h3>
+            <p>Photo, hand sketch, PDF drawing, STEP file or a few lines of text with the main dimensions.</p>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="flow-label">Claude + CADBuddy</div>
+            <h3>Reads and plans</h3>
+            <p>Lists what it sees, plans the feature order, checks your machine limits and asks once if a key size is missing.</p>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">
+            <div class="flow-label">You get</div>
+            <h3>A ready macro</h3>
+            <p>One .bas file with every dimension as a named parameter at the top, in millimetres.</p>
+          </div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step flow-step-gold">
+            <div class="flow-label">SolidWorks builds</div>
+            <h3>The finished part</h3>
+            <p>Native features in the tree, flat pattern ready, and a size report that tells you if it matches the drawing.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -76,24 +113,108 @@
     <section class="section">
       <div class="container">
         <div class="section-head" data-aos="fade-up">
-          <h2>Customer drawings eat your CAD time</h2>
+          <h2>Why shops need it</h2>
           <p>Every quote starts with someone remodelling a part from a sketch, a photo or a "dumb" STEP file. That is slow, and your CAD person becomes the bottleneck.</p>
         </div>
         <div class="grid grid-3">
           <div class="card" data-aos="fade-up" data-aos-delay="0">
             <div class="card-num">01</div>
             <h3>Messy input</h3>
-            <p>Hand sketches, phone photos, PDFs and STEP files with no feature tree. Nothing your laser or press brake can use directly.</p>
+            <p>Customers send hand sketches, phone photos, PDFs and STEP files with no feature tree. None of it goes straight to your laser or press brake.</p>
           </div>
           <div class="card" data-aos="fade-up" data-aos-delay="100">
             <div class="card-num">02</div>
             <h3>Slow quotes</h3>
-            <p>Remodelling every part by hand delays the quote. The faster shop usually wins the job.</p>
+            <p>Remodelling every part by hand delays the quote. The shop that answers first usually wins the job.</p>
           </div>
           <div class="card" data-aos="fade-up" data-aos-delay="200">
             <div class="card-num">03</div>
             <h3>Parts you can't make</h3>
-            <p>Flanges too short for your dies, sheets too thick for your laser. You find out too late.</p>
+            <p>Flanges too short for your dies, sheets too thick for your laser. Without a check you find out on the shop floor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ USE CASES ============ -->
+    <section class="section" id="use-cases">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>What you can use it for</h2>
+          <p>Typical jobs CADBuddy handles in a laser cutting, bending and fabrication shop.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="0">
+            <span class="tag">Quoting</span>
+            <h3>Customer sketch to quote-ready part</h3>
+            <p>A customer emails a hand sketch or a PDF. CADBuddy builds the sheet metal part with the flat pattern, so you can price cutting and bending the same day.</p>
+          </div>
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="100">
+            <span class="tag">STEP files</span>
+            <h3>Rebuild "dumb" STEP files</h3>
+            <p>Imported STEP bodies have no feature tree and often won't unfold. CADBuddy reads the geometry and rebuilds it as a native, editable sheet metal part.</p>
+          </div>
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="200">
+            <span class="tag">Brackets</span>
+            <h3>Brackets and mounting plates</h3>
+            <p>L and U brackets, angle brackets, base plates with hole patterns, slots and cut-outs. The bread and butter of every sheet metal shop.</p>
+          </div>
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="0">
+            <span class="tag">Enclosures</span>
+            <h3>Boxes, covers and U-channels</h3>
+            <p>Bent enclosures, covers, trays and U-profiles with flanges, cut-outs and holes for cable glands, switches or fans.</p>
+          </div>
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="100">
+            <span class="tag">Jigs &amp; fixtures</span>
+            <h3>Welding jigs and frames</h3>
+            <p>Notched profiles with dozens of evenly spaced slots, rectangular tube frames with corner radii, and crossing diagonals with half-lap slots.</p>
+          </div>
+          <div class="card usecase" data-aos="fade-up" data-aos-delay="200">
+            <span class="tag">Product families</span>
+            <h3>Size variants in seconds</h3>
+            <p>Build one part, then change the numbers at the top of the macro and run it again. Ten sizes of the same bracket, with no extra AI cost.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAPABILITIES ============ -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>What it can build</h2>
+          <p>Every part is modelled with real SolidWorks features, the same ones you would use by hand.</p>
+        </div>
+        <div class="cap-grid" data-aos="fade-up">
+          <div class="cap-col">
+            <h3>Sheet metal</h3>
+            <ul class="cap-list">
+              <li><span class="check">✓</span> Base Flange with thickness, bend radius and material</li>
+              <li><span class="check">✓</span> Edge Flanges, each one a named feature in bend order</li>
+              <li><span class="check">✓</span> Flat pattern ready for DXF and cutting</li>
+              <li><span class="check">✓</span> Holes, slots and notches as Normal Cuts</li>
+              <li><span class="check">✓</span> Repeated notches as one pattern, not 40 separate cuts</li>
+            </ul>
+          </div>
+          <div class="cap-col">
+            <h3>Solid parts &amp; profiles</h3>
+            <ul class="cap-list">
+              <li><span class="check">✓</span> Extrusions, cuts and shells</li>
+              <li><span class="check">✓</span> Rounded corners as real 3D fillets</li>
+              <li><span class="check">✓</span> Rectangular and square tubes with corner radii</li>
+              <li><span class="check">✓</span> Half-lap slots for crossing profiles</li>
+              <li><span class="check">✓</span> Every sketch fully dimensioned and editable</li>
+            </ul>
+          </div>
+          <div class="cap-col">
+            <h3>Inputs &amp; outputs</h3>
+            <ul class="cap-list">
+              <li><span class="check">✓</span> Photos, sketches, PDF drawings, text</li>
+              <li><span class="check">✓</span> STEP files, read and split into parts</li>
+              <li><span class="check">✓</span> One .bas macro per part, all sizes in mm</li>
+              <li><span class="check">✓</span> Measured size report after every run</li>
+              <li><span class="check">✓</span> Multi-part assemblies <span class="beta">Beta</span></li>
+            </ul>
           </div>
         </div>
       </div>
@@ -103,39 +224,39 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-head" data-aos="fade-up">
-          <h2>Everything your shop needs</h2>
-          <p>CADBuddy combines a field-tested macro workflow with a library of known SolidWorks API pitfalls, so macros work more often on the first run.</p>
+          <h2>Why it works on the first run</h2>
+          <p>CADBuddy is built on a macro workflow tested on real jobs in a laser and press brake shop, plus a library of known SolidWorks API pitfalls and how to avoid them.</p>
         </div>
         <div class="grid grid-3">
           <div class="card feature" data-aos="fade-up" data-aos-delay="0">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg></div>
-            <h3>Any input, one part</h3>
-            <p>Photo, hand sketch, PDF drawing or STEP file. CADBuddy reads the dimensions, tells you what it understood and asks once if a critical size is missing.</p>
+            <h3>Understands before it builds</h3>
+            <p>Before writing any code, CADBuddy lists the part, the feature order and which sizes came from the drawing and which are assumptions. You catch mistakes before SolidWorks does.</p>
           </div>
           <div class="card feature" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h8l5-12h5"/><path d="M3 18v2h8"/></svg></div>
-            <h3>Real sheet metal</h3>
-            <p>Base Flange, Edge Flange, Tabs and Normal Cut, never fake extrudes. Every bend is a named feature, so the flat pattern and bend order are ready for cutting.</p>
-          </div>
-          <div class="card feature" data-aos="fade-up" data-aos-delay="200">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
             <h3>Knows your machines</h3>
-            <p>A short setup interview captures your lasers, press brakes, tooling, materials and thicknesses. CADBuddy warns you before it designs something you can't build.</p>
+            <p>A setup interview records your lasers, press brakes, tooling, materials and stock thicknesses. CADBuddy warns you before it designs a flange your dies can't bend or a sheet your laser can't cut.</p>
+          </div>
+          <div class="card feature" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+            <h3>Checks its own work</h3>
+            <p>After every run the macro measures the real part and shows its size next to the expected one. If something is off, you see it immediately, not at the press brake.</p>
           </div>
           <div class="card feature" data-aos="fade-up" data-aos-delay="0">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-            <h3>Self-checking macros</h3>
-            <p>At the end of every run the macro measures the model: overall size, volume, feature count, holes. You see at once whether it matches the drawing.</p>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+            <h3>Errors name the exact step</h3>
+            <p>Every step in the macro has a name. If one fails, the message says which one. Paste it back to Claude and you get a fix for that step only.</p>
           </div>
           <div class="card feature" data-aos="fade-up" data-aos-delay="100">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M1 14h6"/><path d="M9 8h6"/><path d="M17 16h6"/></svg></div>
-            <h3>Parametric re-runs</h3>
-            <p>Every dimension sits at the top of the macro. Change a number, run it again and get the next size variant, with no extra AI cost.</p>
+            <h3>Fully editable afterwards</h3>
+            <p>No dead geometry. Every sketch is dimensioned, every feature is named, and the part stays editable in the SolidWorks feature tree like one you modelled yourself.</p>
           </div>
           <div class="card feature" data-aos="fade-up" data-aos-delay="200">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-            <h3>Field-tested reliability</h3>
-            <p>Built on a macro workflow tested in a real laser and press brake shop, plus a library of known SolidWorks API pitfalls. Errors name the exact step that failed.</p>
+            <h3>You stay in control</h3>
+            <p>Claude never touches your computer. It only writes the macro file. You decide when to run it inside SolidWorks.</p>
           </div>
         </div>
       </div>
@@ -146,13 +267,13 @@
       <div class="container">
         <div class="section-head" data-aos="fade-up">
           <h2>Start in 3 steps</h2>
-          <p>No server, no plugin, no coding. If you can run a macro, you can use CADBuddy.</p>
+          <p>If you can run a macro, you can use CADBuddy.</p>
         </div>
         <div class="grid grid-3 steps">
           <div class="step" data-aos="fade-up" data-aos-delay="0">
             <div class="step-num">1</div>
             <h3>Set up your shop</h3>
-            <p>Install the skill in Claude and answer the setup interview about your machines, tooling and materials. You get your own personalised CADBuddy.</p>
+            <p>Add the skill to Claude and answer the setup interview about your machines, tooling and materials. You get your own personalised CADBuddy. The setup video walks you through it. (included in the product)</p>
           </div>
           <div class="step" data-aos="fade-up" data-aos-delay="100">
             <div class="step-num">2</div>
@@ -162,8 +283,43 @@
           <div class="step" data-aos="fade-up" data-aos-delay="200">
             <div class="step-num">3</div>
             <h3>Run the macro</h3>
-            <p>Import the .bas file in SolidWorks and press F5. The part builds itself, checks itself and is ready for the flat pattern.</p>
+            <p>In SolidWorks: Tools, Macro, New, import the .bas file and press F5. The part builds itself, checks itself and is ready for the flat pattern.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO IT'S FOR ============ -->
+    <section class="section" id="who">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <h2>Who it's for</h2>
+        </div>
+        <div class="who-grid">
+          <div class="card who" data-aos="fade-up" data-aos-delay="0">
+            <h3>Laser cutting &amp; bending shops</h3>
+            <p>Turn customer drawings into cut-ready parts and quote faster.</p>
+          </div>
+          <div class="card who" data-aos="fade-up" data-aos-delay="100">
+            <h3>Machine &amp; equipment builders</h3>
+            <p>Brackets, guards, covers and frames without the repetitive modelling.</p>
+          </div>
+          <div class="card who" data-aos="fade-up" data-aos-delay="200">
+            <h3>Fabricators &amp; welding shops</h3>
+            <p>Jigs, fixtures, tube frames and notched profiles from a sketch.</p>
+          </div>
+          <div class="card who" data-aos="fade-up" data-aos-delay="300">
+            <h3>Design engineers &amp; freelancers</h3>
+            <p>Hand off the routine parts and keep your time for real design work.</p>
+          </div>
+        </div>
+        <div class="limits" data-aos="fade-up">
+          <h3>Good to know</h3>
+          <ul>
+            <li>CADBuddy is made for sheet metal and prismatic parts. Free-form, organic shapes are possible but take more rounds.</li>
+            <li>A photo without any dimension only gives proportions. Give at least one real size, or better, a dimensioned drawing.</li>
+            <li>Always check the size report and the flat pattern before you cut. CADBuddy speeds up modelling, it doesn't replace your engineer's final check.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -179,13 +335,13 @@
           <div class="price-top">
             <span class="badge">One-time payment</span>
             <h3>CADBuddy</h3>
-            <div class="price"><span class="amount">€297</span><span class="per">/ 12 months of updates &amp; support</span></div>
+            <div class="price"><span class="amount">€97</span><span class="per">/ 12 months of updates &amp; support</span></div>
           </div>
           <ul class="price-list">
             <li><span class="check">✓</span> The CADBuddy Claude skill</li>
             <li><span class="check">✓</span> 10–20 minute setup &amp; usage video</li>
             <li><span class="check">✓</span> Setup interview that builds your shop-specific version</li>
-            <li><span class="check">✓</span> Example macros (brackets, boxes, enclosures)</li>
+            <li><span class="check">✓</span> Library of tested helper functions and example macros</li>
             <li><span class="check">✓</span> 12 months of updates and new tested features</li>
             <li><span class="check">✓</span> 12 months of email support</li>
           </ul>
@@ -204,6 +360,10 @@
         </div>
         <div class="faq" data-aos="fade-up">
           <details>
+            <summary>What exactly is CADBuddy?</summary>
+            <p>A skill for Claude, Anthropic's AI assistant. A skill is a package of instructions, rules and tested code that Claude loads when you ask it to model a part. With CADBuddy loaded, Claude writes SolidWorks macros that follow proven modelling rules for sheet metal and fabricated parts.</p>
+          </details>
+          <details>
             <summary>Do I need to know how to code?</summary>
             <p>No. Claude writes the macro. You import one file into SolidWorks and press F5. The setup video shows every click.</p>
           </details>
@@ -216,16 +376,28 @@
             <p>No. CADBuddy only writes the macro file. You decide when to run it inside SolidWorks, so nothing happens on your machine without you.</p>
           </details>
           <details>
+            <summary>Is the result a real SolidWorks model or just a dead body?</summary>
+            <p>A real model. The macro builds the part with native features (Base Flange, Edge Flange, Cut, Fillet, Shell), every sketch is dimensioned, and you can edit everything in the feature tree afterwards.</p>
+          </details>
+          <details>
             <summary>Can it work from a photo without dimensions?</summary>
             <p>A photo alone only shows proportions. Add at least one known dimension, or a ruler in the photo, and CADBuddy can scale the part. Fully dimensioned drawings give the best results.</p>
           </details>
           <details>
+            <summary>Can it handle STEP files from customers?</summary>
+            <p>Yes. CADBuddy reads the STEP file, splits assemblies into parts, measures thicknesses, holes and bends, and rebuilds each part with native SolidWorks features, so you get an editable model that unfolds.</p>
+          </details>
+          <details>
             <summary>What kind of parts does it handle best?</summary>
-            <p>Sheet metal and prismatic parts: brackets, boxes, enclosures, plates, holes, slots, bends and patterns. Free-form organic shapes are possible but need more iterations.</p>
+            <p>Sheet metal and prismatic parts: brackets, boxes, enclosures, covers, plates, tube frames, jigs, holes, slots, notches and bends. Free-form organic shapes are possible but need more iterations.</p>
           </details>
           <details>
             <summary>What if a macro stops with an error?</summary>
             <p>Every step in the macro has a name, so the error tells you exactly where it stopped. Send the message back to Claude and you get a fixed macro for that step.</p>
+          </details>
+          <details>
+            <summary>Does it work with my SolidWorks version?</summary>
+            <p>It is developed and tested on SOLIDWORKS 2025, including an OEM version used in laser cutting shops. Any recent desktop version that runs VBA macros should work. If something behaves differently on your version, support helps you fix it.</p>
           </details>
           <details>
             <summary>What does support include?</summary>
@@ -254,6 +426,8 @@
       <div>
         <h4>Quick links</h4>
         <ul>
+          <li><a href="#what">What it does</a></li>
+          <li><a href="#use-cases">Use cases</a></li>
           <li><a href="#features">Features</a></li>
           <li><a href="#how">How it works</a></li>
           <li><a href="#pricing">Pricing</a></li>
@@ -264,7 +438,7 @@
         <h4>Legal &amp; support</h4>
         <ul>
           <!-- Replace with your real support address -->
-          <li><a href="mailto:hello@cadbuddy.com">hello@cadbuddy.com</a></li>
+          <li><a href="mailto:bentheap006@gmail.com">hello@cadbuddy.com</a></li>
           <li><a href="#">Terms of service</a></li>
           <li><a href="#">Privacy policy</a></li>
         </ul>
