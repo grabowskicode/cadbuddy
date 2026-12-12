@@ -339,14 +339,18 @@
           </div>
           <ul class="price-list">
             <li><span class="check">✓</span> The CADBuddy Claude skill</li>
-            <li><span class="check">✓</span> 10–20 minute setup &amp; usage video</li>
+            <li><span class="check">✓</span> The Setup &amp; usage video</li>
             <li><span class="check">✓</span> Setup interview that builds your shop-specific version</li>
             <li><span class="check">✓</span> Library of tested helper functions and example macros</li>
             <li><span class="check">✓</span> 12 months of updates and new tested features</li>
             <li><span class="check">✓</span> 12 months of email support</li>
           </ul>
           <!-- CHECKOUT: replace href="#" with your payment link (Stripe, Lemon Squeezy, etc.) -->
-          <a href="#" class="btn btn-primary btn-block btn-pulse">Get CADBuddy now</a>
+          <a href="https://buy.stripe.com/6oUfZhgEm3XX7j8doy4gg00" class="btn btn-primary btn-block btn-pulse">Get CADBuddy now</a>
+          <button type="button" class="btn btn-outline btn-block btn-setup" id="open-setup">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 5v14l11-7z"/></svg>
+            Watch the setup video
+          </button>
           <p class="price-note">Requires a Claude Pro or Team plan, Windows and desktop SOLIDWORKS.</p>
         </div>
       </div>
@@ -450,6 +454,16 @@
     </div>
   </footer>
 
+  <!-- ============ SETUP VIDEO POPUP (setup.mp4 in the same folder) ============ -->
+  <div class="video-modal" id="setup-modal" aria-hidden="true">
+    <div class="video-modal-box" role="dialog" aria-modal="true" aria-label="CADBuddy setup video">
+      <button type="button" class="video-modal-close" id="close-setup" aria-label="Close video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <video id="setup-video" src="setup.mp4" controls playsinline preload="metadata"></video>
+    </div>
+  </div>
+
   <!-- ============ SCRIPTS ============ -->
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.10/SmoothScroll.min.js"></script>
@@ -504,6 +518,31 @@
       const p = video.play();
       if (p && p.catch) p.catch(sync);
       sync();
+    })();
+
+    // Setup video popup: opens over the page, plays with controls, closes with X, Esc or a click outside
+    (() => {
+      const modal = document.getElementById("setup-modal");
+      const video = document.getElementById("setup-video");
+      const vsl = document.getElementById("vsl-video");
+      const open = () => {
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        if (vsl && !vsl.paused) vsl.pause();
+        video.currentTime = 0;
+        video.play().catch(() => {});
+      };
+      const close = () => {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        video.pause();
+      };
+      document.getElementById("open-setup").addEventListener("click", open);
+      document.getElementById("close-setup").addEventListener("click", close);
+      modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && modal.classList.contains("open")) close(); });
     })();
 
     // Block copying text from the page

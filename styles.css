@@ -304,6 +304,36 @@ svg { display: block; }
 .per { color: var(--muted); font-size: 14.5px; }
 .price-list { margin: 28px 0; display: grid; gap: 12px; }
 .price-list li { font-size: 15.5px; }
+.btn-setup { margin-top: 12px; gap: 10px; font-family: inherit; }
+.btn-setup svg { width: 16px; height: 16px; color: var(--gold); }
+
+/* ===== Setup video popup ===== */
+.video-modal {
+  position: fixed; inset: 0; z-index: 2000;
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
+}
+.video-modal.open { opacity: 1; visibility: visible; }
+.video-modal-box {
+  position: relative; width: 100%; max-width: 1000px; aspect-ratio: 16 / 9;
+  border: 2px solid var(--gold); border-radius: 12px; background: #000;
+  transform: scale(.96); transition: transform .3s;
+}
+.video-modal.open .video-modal-box { transform: scale(1); }
+.video-modal-box video { width: 100%; height: 100%; display: block; border-radius: 10px; background: #000; }
+.video-modal-close {
+  position: absolute; top: -18px; right: -18px; z-index: 1;
+  width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center;
+  background: var(--gold); color: #0a0a0a;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  transition: transform .15s;
+}
+.video-modal-close:hover { transform: scale(1.08); }
+.video-modal-close svg { width: 20px; height: 20px; }
+
 .price-note { margin-top: 14px; text-align: center; color: var(--muted); font-size: 13px; }
 
 /* ===== FAQ ===== */
@@ -398,6 +428,9 @@ svg { display: block; }
 
   .price-card { padding: 26px 22px; }
   .amount { font-size: 52px; }
+
+  .video-modal { padding: 14px; }
+  .video-modal-close { top: -14px; right: -6px; width: 38px; height: 38px; }
 
   .faq summary { font-size: 15.5px; padding: 17px 0; }
   .faq details { padding: 0 18px; }
